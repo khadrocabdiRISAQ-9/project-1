@@ -1,64 +1,244 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Project 1 - Home</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #f4f6f9;
-            text-align: center;
-        }
-        header {
-            background: #174ea6;
-            color: white;
-            padding: 25px;
-        }
-        nav {
-            background: #222;
-            padding: 15px;
-        }
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-        main {
-            padding: 60px 20px;
-        }
-        h2 {
-            color: #174ea6;
-        }
-        footer {
-            background: #174ea6;
-            color: white;
-            padding: 15px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROJECT 1 - Home</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fc;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(135deg, #123c69, #7041c5);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #102a43;
+    padding: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    background: linear-gradient(135deg, #123c69, #7041c5);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: white;
+    color: #4c1d95;
+    padding: 14px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ddd6fe;
+}
+
+section {
+    padding: 55px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #174ea6;
+    margin-bottom: 25px;
+}
+
+.about p {
+    line-height: 1.8;
+    max-width: 700px;
+    margin: auto;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    width: 270px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px #00000015;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card h3 {
+    color: #7041c5;
+    margin-bottom: 15px;
+}
+
+.card p {
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.student {
+    background: #e9edff;
+}
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media(max-width: 600px) {
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    nav a {
+        margin: 8px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 320px;
+    }
+}
+</style>
 </head>
+
 <body>
 
 <header>
-    <h1>Welcome to Our Website</h1>
-    <p>Project 1 - Group Assignment</p>
+    <h1>PROJECT 1</h1>
+    <p>Welcome To Our Website</p>
 </header>
 
 <nav>
     <a href="index.html">Home</a>
-    <a href="contacta.html">Contact Us</a>
+    <a href="contacts.html">Contact</a>
 </nav>
 
-<main>
-    <h2>Home Page</h2>
-    <p>Welcome to our project website.</p>
-    <p>We are happy to share our work with you.</p>
-    <a href="contacta.html">Contact Us</a>
-</main>
+<div class="hero">
+    <h2>Welcome to PROJECT 1</h2>
+    <p>Discover Our Beautiful Student Project Website</p>
+    <a href="contacts.html" class="btn">Contact Us</a>
+</div>
+
+<section class="about">
+    <h2>About Our Project</h2>
+    <p>
+        Welcome to our student project website.
+        This project demonstrates our creativity,
+        knowledge and skills in HTML and CSS.
+        We are happy to share our work with you.
+    </p>
+</section>
+
+<section class="student">
+    <h2>Student Information</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Khadro</h3>
+            <p>Name: Khadro</p>
+            <p>Course: Information Technology</p>
+            <p>Project: Website Development</p>
+        </div>
+
+        <div class="card">
+            <h3>Dahabo</h3>
+            <p>Name: Dahabo</p>
+            <p>Course: Information Technology</p>
+            <p>Project: Website Development</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Creating beautiful and modern website designs.</p>
+        </div>
+
+        <div class="card">
+            <h3>HTML Development</h3>
+            <p>Building website structures using HTML.</p>
+        </div>
+
+        <div class="card">
+            <h3>CSS Styling</h3>
+            <p>Designing websites with attractive colors and layouts.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about">
+    <h2>Our Team</h2>
+    <p>
+        We are Khadro and Dahabo.
+        We are students working together
+        to develop creative and useful projects.
+    </p>
+</section>
 
 <footer>
-    <p>Copyright © 2026 Project 1</p>
+    <p>Copyright &copy; 2026 PROJECT 1</p>
+    <p>Designed by Khadro and Dahabo</p>
 </footer>
 
 </body>
