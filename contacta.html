@@ -1,16 +1,210 @@
-HTML
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Contact Us</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PROJECT 1 - Contact</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6fc;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(135deg, #123c69, #7041c5);
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+nav {
+    background: #102a43;
+    text-align: center;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a78bfa;
+}
+
+.hero {
+    background: linear-gradient(135deg, #123c69, #7041c5);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.contact {
+    max-width: 650px;
+    margin: 45px auto;
+    padding: 35px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px #00000015;
+}
+
+.contact h2 {
+    color: #174ea6;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact p {
+    margin-bottom: 15px;
+    color: #444;
+}
+
+.students {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.student-card {
+    background: #f0edff;
+    color: #4c1d95;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    width: 45%;
+    min-width: 180px;
+}
+
+.student-card h3 {
+    margin-bottom: 8px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    background: #5b21b6;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #123c69;
+}
+
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    line-height: 1.8;
+}
+
+@media(max-width: 650px) {
+    .contact {
+        margin: 25px 15px;
+    }
+
+    .student-card {
+        width: 100%;
+    }
+}
+</style>
 </head>
+
 <body>
-    <h1>Contact Us</h1>
-    <p>Name: Ahmed</p>
-    <p>Email: example@gmail.com</p>
-    <p>Phone: 123456789</p>
+
+<header>
+    <h1>PROJECT 1</h1>
+    <p>Welcome To Our Website</p>
+</header>
+
+<nav>
     <a href="index.html">Home</a>
+    <a href="contacts.html">Contact</a>
+</nav>
+
+<div class="hero">
+    <h1>Contact Us</h1>
+    <p>We Would Love To Hear From You</p>
+</div>
+
+<div class="contact">
+
+    <h2>Get In Touch</h2>
+
+    <p><strong>Project:</strong> Student Website</p>
+    <p><strong>Course:</strong> Information Technology</p>
+
+    <div class="students">
+
+        <div class="student-card">
+            <h3>Khadro</h3>
+            <p>Student 1</p>
+        </div>
+
+        <div class="student-card">
+            <h3>Dahabo</h3>
+            <p>Student 2</p>
+        </div>
+
+    </div>
+
+    <form onsubmit="event.preventDefault(); alert('Thank you for contacting us!'); this.reset();">
+
+        <input type="text" placeholder="Your Name" required>
+
+        <input type="email" placeholder="Your Email" required>
+
+        <input type="text" placeholder="Subject" required>
+
+        <textarea placeholder="Write Your Message..." required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</div>
+
+<footer>
+    <p>Copyright &copy; 2026 PROJECT 1</p>
+    <p>Designed by Khadro and Dahabo</p>
+</footer>
+
 </body>
 </html>
-
-
